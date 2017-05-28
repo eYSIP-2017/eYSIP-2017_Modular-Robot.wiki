@@ -31,9 +31,14 @@ If it has an 'EN' pin with a switch, press the switch and hold before powering t
 
 Once in AT mode, open your Serial Monitor and try sending 'AT'. You should get an 'OK' response. Try at different baud rates. If that didn't work, keep holding the button on your HC05 and send 'AT' while it is still pressed. This worked for our modules (We have to keep the button pressed while sending any AT command). 
 
-Follow these steps: Master_config and Slave_Config, in our repo to pair the modules. 
+Follow these steps: Master_config and Slave_Config, in our repo to pair the modules.
+
+<img src="https://github.com/eYSIP-2017/eYSIP-2017_Modular-Robot/blob/master/Basic%20Interfacing/Schematics/Config_Bluetooth_ATComm(Slave%20Config).jpg" width="500" height="300" />
+<img src="https://github.com/eYSIP-2017/eYSIP-2017_Modular-Robot/blob/master/Basic%20Interfacing/Schematics/Config_Bluetooth_ATComm(Master%20Config).jpg" width="500" height="300" />
 
 Once all the modules are tested, we tried out this small circuit which allowed us to control 2 servos via commands sent from our phone/computer Bluetooth and another servo is controlled using distance measured by the Sharp IR sensor:
+
+![](https://github.com/eYSIP-2017/eYSIP-2017_Modular-Robot/blob/master/Basic%20Interfacing/Schematics/Task2_Servo-3_Nano_HC05.jpg)
 
 Upload the code 'basic_test.ino' to try it out. For connecting your computer, open Bluetooth and search for devices. Pair up with the slave module. After this, you should have a COM port listed in your Device Manager for Bluetooth. Open up that in a Serial monitor and your PC should be connected automatically with the HC05.
 
