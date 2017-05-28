@@ -31,7 +31,7 @@ If it has an 'EN' pin with a switch, press the switch and hold before powering t
 
 Once in AT mode, open your Serial Monitor and try sending 'AT'. You should get an 'OK' response. Try at different baud rates. If that didn't work, keep holding the button on your HC05 and send 'AT' while it is still pressed. This worked for our modules (We have to keep the button pressed while sending any AT command). 
 
-Follow these steps: Master_config and Slave_Config, in our repo to pair the modules.
+Follow these steps: [Master_Config](https://github.com/eYSIP-2017/eYSIP-2017_Modular-Robot/blob/master/Basic%20Interfacing/Config_Bluetooth_Master.pdf) and [Slave_Config](https://github.com/eYSIP-2017/eYSIP-2017_Modular-Robot/blob/master/Basic%20Interfacing/Config_Bluetooth_Slave.pdf), to pair the modules.
 
 <img src="https://github.com/eYSIP-2017/eYSIP-2017_Modular-Robot/blob/master/Basic%20Interfacing/Schematics/Config_Bluetooth_ATComm(Slave%20Config).jpg" width="500" height="300" />
 <img src="https://github.com/eYSIP-2017/eYSIP-2017_Modular-Robot/blob/master/Basic%20Interfacing/Schematics/Config_Bluetooth_ATComm(Master%20Config).jpg" width="500" height="300" />
