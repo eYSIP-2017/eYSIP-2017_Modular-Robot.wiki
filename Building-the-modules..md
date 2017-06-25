@@ -1,6 +1,6 @@
 For this part, we have to follow Alberto's original [instructions](https://hackaday.io/project/9976/instructions) and here are some tips/improvements we learned and implemented while building the modules: 
 
-* For modifying the servos, we used 2.2k ohm resistors at both the potentiometer ends as shown in this [video](https://www.youtube.com/watch?v=ymW0Lwmw14Y). Also, we soldered thin 30 gauge wires inside the servo and brought it out to add resistors. Directly adding the resistors inside was possible but involved a lot of hassle to fit it all back in the tiny case, so this was easier for us. After adding resistors, angles from 180 to 0 are between 140~130 to 22~28(vary slightly from motor to motor)
+* For modifying the servos, we used 2.2k ohm resistors at both the potentiometer ends as shown in this [video](https://www.youtube.com/watch?v=ymW0Lwmw14Y). Also, we soldered thin 30 gauge wires inside the servo and brought it out to add resistors. Directly adding the resistors inside was possible but involved a lot of hassle to fit it all back in the tiny case, so this was easier for us. After adding resistors, angles from 180 to 0 are between 140\~130 to 22\~28(vary slightly from motor to motor)
 
 <insert image>
 
