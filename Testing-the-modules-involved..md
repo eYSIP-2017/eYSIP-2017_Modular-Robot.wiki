@@ -42,6 +42,12 @@ Once all the modules are tested, we tried out this small circuit which allowed u
 Upload the code 'basic_test.ino' to try it out. For connecting your computer, open Bluetooth and search for devices. Pair up with the slave module. After this, you should have a COM port listed in your Device Manager for Bluetooth. Open up that in a Serial monitor and your PC should be connected automatically with the HC05.
 
 ## 6. VL53L0X Laser ToF Sensor.
+The VL53L0X is a very tiny ToF LASER ranging sensor which means that it calculates distance based on the 'Time of Flight' of LASER rays which go and bounce back from the surface directly in front of it. It has a narrow cone of sensing and provides accurate readings in the rated 50 - 1200 mm of range distance but we found that readings up to 10-20mm could be detected. If you need a shorter, close distance range, consider the VL6180X which can measure 5mm to 200mm.
+It interfaces via I2C and all details are nicely given by [Adafruit](https://learn.adafruit.com/adafruit-vl53l0x-micro-lidar-distance-sensor-breakout/overview) here. Also, check the STMicroelectronics' datasheet.
+
+One particular disadvantage of the Adafruit library is that the I2C address is fixed (though VL53L0X supports this) so multiple sensors would require additional GPIOs for holding the other sensors in a RESET state while measuring from one sensor. So there is this library by [Pololu](https://github.com/pololu/vl53l0x-arduino) which allows changing I2C addresses too.
+
+Check out example codes by both libraries and choose one as per your requirements. We had just 1 sensor and also found the Pololu library much later, so we went with Adafruit in our codes. Make sure you check the distances read by the sensor with some reference scale, ours required an offset of -30mm for some reason.
 
 ## 5. NRF24L01 RF Module.
 
