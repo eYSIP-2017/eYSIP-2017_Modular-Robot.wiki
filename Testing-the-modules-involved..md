@@ -3,10 +3,11 @@ Interfacing the Sharp IR 2Y0A21 with the Arduino is very simple! The pins from t
 
 ![Sharp IR pinout](https://1.bp.blogspot.com/-8-FKOn83ECI/WF68iwu1sXI/AAAAAAAAAN4/OKCRHx7IeDk2Fj8CtFoL3i-ir1SaOhb6ACLcB/s1600/SharpIR_Pinout.jpg)
 
-Connections:
-Vo  <---> Arduino Analog Pin (A0)
-Vcc <---> 5V
-GND <---> GND
+Connections: <br>
+Vo  <---> Arduino Analog Pin (A0)<br>
+Vcc <---> 5V<br>
+GND <---> GND<br>
+
 The Vo pin from the sensor gives analog values between roughly 0.4V to 2.6V for distances ranging 80cm to 10cm (Voltage decreases as distance increases). So by reading these analog values from Vo pin, we can directly relate it to the distance!
 
 This library [here](https://github.com/guillaume-rico/SharpIR) by guillaume-rico makes the job even simpler for us. Get his library and check out his example code.
@@ -47,8 +48,19 @@ It interfaces via I2C and all details are nicely given by [Adafruit](https://lea
 
 One particular disadvantage of the Adafruit library is that the I2C address is fixed (though VL53L0X supports this) so multiple sensors would require additional GPIOs for holding the other sensors in a RESET state while measuring from one sensor. So there is this library by [Pololu](https://github.com/pololu/vl53l0x-arduino) which allows changing I2C addresses too.
 
-Check out example codes by both libraries and choose one as per your requirements. We had just 1 sensor and also found the Pololu library much later, so we went with Adafruit in our codes. Make sure you check the distances read by the sensor with some reference scale, ours required an offset of -30mm for some reason.
+Check out example codes by both libraries and choose one as per your requirements. We had just 1 sensor and also found the Pololu library much later, so we went with Adafruit in our codes. 
+
+Connections: <br>
+VCC <---> 5V <br>
+GND <---> GND <br>
+SDA <---> A4(SDA) <br>
+SCL <---> A5(SCL) <br>
+
+Make sure you check the distances read by the sensor with some reference scale, ours required an offset of -30mm for some reason.
 
 ## 5. NRF24L01 RF Module.
+The NRF24L01 by Nordic Semiconductors is a very cheap radio module, based on the 2.4Ghz RF frequency, which offers multiceiver configuration networks that we require. HC-05 cannot handle multiple connections at once and disconnecting and reconnecting from one module to another would be very slow, so this RF24 module is used for broadcasting messages from MASTER to SLAVES.
 
+It communicates with the Arduino using SPI and this library [here](https://github.com/nRF24/RF24) makes it easy for us. This website [here](https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo) provides all the info required for your nRF24l01 interfacing needs. The font is a bit hard on the eyes but the content is great.
 
+You will require 2 Arduinos, each connected with an RF24 module to test them out. Load the example sketch 'GettingStarted' on both Arduinos (with different radioNumber for both) and open 2 Serial monitors to see the communication happen. A detailed explanation is given in the links above.
