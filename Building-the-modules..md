@@ -8,4 +8,8 @@ For this part, we have to follow Alberto's original [instructions](https://hacka
 
 * We used the thin 30 gauge insulated wires used for the servo modification again for wiring the HC-05 and nRF24 modules. It's thin and fits and bends easily inside the tightly packed modules. Use proper soldered connections or proper connectors everywhere, do not use breadboard jumpers! They are notorious for causing issues.
 
+* 
+
+### Adding Sensors
+
 **This page is under construction**
