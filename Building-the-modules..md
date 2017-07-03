@@ -31,3 +31,6 @@ This is the internal circuitry:<br>
 ![sensor wiring](https://s19.postimg.org/4u7iigfqb/IMG_20170626_135906.jpg)
 
 A sensor was added to the female base face. Just cut a rectangular notch about the size of the sensor and hot glue it in place. Send the Vcc, GND, SDA and SCL wires through the hinge to the other side and solder it to the Arduino Nano.
+
+This is the final schematic:
+![final schematic](https://s19.postimg.org/9cx8qmvmr/Modular_Schematic_bb.jpg)
